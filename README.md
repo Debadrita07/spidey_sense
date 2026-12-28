@@ -1,6 +1,6 @@
-# Silkcast
+# Spidey_sense
 
-Cast spider webs over your real Mac windows with your hand, and pull them away into the Dock. A webcam tracks one hand: point to aim, pinch to select, open your fist to cast a web, and close it to send the window away.
+Cast spider webs over your windows in your Mac with your hand, and pull them away into the Dock. A webcam tracks one hand: point to aim, pinch to select, open your fist to cast a web, and close it to send the window away.
 
 ![Webs spreading over windows, which then minimise to the Dock](demo.gif)
 
