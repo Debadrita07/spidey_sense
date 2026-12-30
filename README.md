@@ -1,4 +1,4 @@
-# Spidey_sense
+# Tingle
 
 Cast spider webs over your windows in your Mac with your hand, and pull them away into the Dock. A webcam tracks one hand: point to aim, pinch to select, open your fist to cast a web, and close it to send the window away.
 
@@ -36,7 +36,7 @@ Written for macOS. Python 3 and a webcam are required.
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-python silkcast.py
+python tingle.py
 ```
 
 | Option | Effect |
@@ -48,7 +48,7 @@ The hand-tracking model (about 8 MB) downloads on the first run. macOS will ask 
 
 Stop with **Ctrl+C** in Terminal. The Terminal app running it can be clicked but not webbed. The web covers the main display only.
 
-Settings for the web's density and color, cursor steadiness and hand area are at the top of `silkcast.py`.
+Settings for the web's density and color, cursor steadiness and hand area are at the top of `tingle.py`.
 
 ## Related
 

@@ -1,4 +1,4 @@
-"""Silkcast: point, click and web your real Mac windows away with one hand.
+"""Tingle: point, click and web your real Mac windows away with one hand.
 
 1. Point             your index fingertip moves the cursor, with a red sight
 2. Pinch             touch index to thumb: clicks, and locks red corners on that window
@@ -9,9 +9,9 @@ Bring one back:      point at the Dock. The sight locks onto the nearest icon; p
                      The window that opens is selected, ready to web again.
 
 These are real clicks: a pinch on a link or button presses it.
-    python silkcast.py            minimise
-    python silkcast.py --close    really close (press the red button)
-    python silkcast.py --camera 1 use another camera (0 may be your iPhone)
+    python tingle.py            minimise
+    python tingle.py --close    really close (press the red button)
+    python tingle.py --camera 1 use another camera (0 may be your iPhone)
 A test web appears for 3 seconds at the start, so you know the drawing works.
 Stop with Ctrl+C in Terminal. The Terminal running this can be clicked but not webbed.
 """
@@ -650,7 +650,7 @@ def list_windows(Quartz, own):
 
 def make_overlay(AppKit):
     """A see-through, click-through layer over the main display."""
-    class SilkcastView(AppKit.NSView):
+    class TingleView(AppKit.NSView):
         def isFlipped(self):           # y runs down, like window positions
             return True
 
@@ -702,7 +702,7 @@ def make_overlay(AppKit):
     window.setCollectionBehavior_(AppKit.NSWindowCollectionBehaviorCanJoinAllSpaces
                                   | AppKit.NSWindowCollectionBehaviorFullScreenAuxiliary
                                   | AppKit.NSWindowCollectionBehaviorStationary)
-    view = SilkcastView.alloc().initWithFrame_(((0, 0), (screen.size.width, screen.size.height)))
+    view = TingleView.alloc().initWithFrame_(((0, 0), (screen.size.width, screen.size.height)))
     view.shapes = []
     window.setContentView_(view)
     window.orderFrontRegardless()
@@ -730,7 +730,7 @@ def find_model():
 
 def main():
     if sys.platform != 'darwin':
-        raise SystemExit('Silkcast controls macOS windows, so it only runs on a Mac.')
+        raise SystemExit('Tingle controls macOS windows, so it only runs on a Mac.')
     import AppKit
     import Quartz
     import cv2
